@@ -1,20 +1,20 @@
 {
-    "manifests":  [
-                      {
-                          "key":  "characters",
-                          "version":  121
-                      },
-                      {
-                          "key":  "light_cones",
-                          "version":  82
-                      },
-                      {
-                          "key":  "relics",
-                          "version":  31
-                      },
-                      {
-                          "key":  "ornaments",
-                          "version":  24
-                      }
-                  ]
+  "manifests": [
+    {
+      "key": "characters",
+      "version": 121
+    },
+    {
+      "key": "light_cones",
+      "version": 83
+    },
+    {
+      "key": "relics",
+      "version": 31
+    },
+    {
+      "key": "ornaments",
+      "version": 24
+    }
+  ]
 }
