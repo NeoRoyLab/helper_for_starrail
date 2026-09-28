@@ -1,0 +1,76 @@
+{
+  "id": "pearl",
+  "name": {
+    "en": "Pearl",
+    "uk": "Перлина",
+    "ru": "Жемчуг",
+    "pt": "Pearl"
+  },
+  "rarity": 5,
+  "element": "ice",
+  "path": "the_elation",
+  "description": {
+    "en": "One of the IPC's Ten Stonehearts and an Intellitron devoted to the study of art. Pearl pursues beauty without abandoning the instincts of Preservation, protecting Elation teams through healing, damage reduction, and carefully chosen extra turns.",
+    "uk": "Одна з Десяти кам'яних сердець КММ та інтелітронка, віддана дослідженню мистецтва. Перлина прагне довершеної краси, не зрікаючись засад Збереження, і захищає загони Радості лікуванням, зменшенням шкоди та влучно обраними додатковими ходами.",
+    "ru": "Одна из Десяти Каменных Сердец КММ и интеллитрон, посвятившая себя изучению искусства. Жемчуг стремится к совершенной красоте, не забывая принципов Сохранения, и защищает отряды Радости лечением, снижением урона и умело выбранными дополнительными ходами.",
+    "pt": "Uma das Dez Corações de Pedra da CPI e uma Intellitron dedicada ao estudo da arte. Pearl busca a beleza sem abandonar os princípios da Preservação, protegendo equipes de Euforia com cura, redução de dano e turnos extras bem escolhidos."
+  },
+  "assets": {
+    "portrait": "characters/pearl/portrait.png",
+    "thumbnail": "characters/pearl/thumb.png"
+  },
+  "stats": {
+    "hp": 1203,
+    "atk": 466,
+    "def": 728,
+    "spd": 99,
+    "taunt": 100
+  },
+  "materials": {
+    "ascension_group": "whimsy_wax",
+    "ascension_unique": "sea_sirens_torn_fin",
+    "trace_group": "the_fluffy_hand-drawn_storyboards",
+    "trace_unique": "high_hopes_of_the_falsely_enlightened"
+  },
+  "best_light_cones": [
+    { "item_id": "colors_for_tomorrow", "rarity": 5, "is_best": true },
+    { "item_id": "when_she_decided_to_see", "rarity": 5, "is_best": false },
+    { "item_id": "until_the_flowers_bloom_again", "rarity": 5, "is_best": false },
+    { "item_id": "mushy_shroomys_adventures", "rarity": 4, "is_best": false }
+  ],
+  "best_relics": [
+    "dreamlit_actor",
+    "diviner_of_distant_reach",
+    "warrior_goddess_of_sun_and_thunder"
+  ],
+  "best_ornaments": [
+    "broken_keel",
+    "sprightly_vonwacq",
+    "city_of_converging_stars"
+  ],
+  "relic_stats": {
+    "body": [
+      { "id": "outgoing_healing", "sep": ">" },
+      { "id": "def_percent" }
+    ],
+    "feet": [
+      { "id": "speed" }
+    ],
+    "sphere": [
+      { "id": "def_percent" }
+    ],
+    "rope": [
+      { "id": "energy_regen" }
+    ]
+  },
+  "best_substats": [
+    { "id": "speed", "sep": ">" },
+    { "id": "def_percent", "sep": "" }
+  ],
+  "synergy": [
+    "silver_wolf_lv_999",
+    "evanescia",
+    "aventurine_waveflair",
+    "sparxie"
+  ]
+}

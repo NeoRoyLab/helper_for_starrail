@@ -1,0 +1,36 @@
+{
+  "id": "colors_for_tomorrow",
+  "name": {
+    "en": "Colors for Tomorrow",
+    "uk": "Барви для завтрашнього дня",
+    "ru": "Краски для завтрашнего дня",
+    "pt": "Cores para o Amanhã"
+  },
+  "rarity": 5,
+  "path": "elation",
+  "stats": {
+    "hp_min": 48,
+    "hp_max": 1058,
+    "atk_min": 22,
+    "atk_max": 476,
+    "def_min": 27,
+    "def_max": 595
+  },
+  "description": {
+    "en": "Increases the wearer's DEF by 48-96%. When the wearer uses an Elation Skill on all allies, increases DMG taken by all enemies by 22-44% for 3 turn(s), regenerates a fixed 10 Energy for the wearer, and restores HP for all allies equal to 10-20% of the wearer's DEF.",
+    "uk": "Підвищує захист власника на 48-96%. Коли власник застосовує навичку Радості на всіх союзників, отримувана всіма ворогами шкода підвищується на 22-44% на 3 ходи, власник відновлює фіксовані 10 од. енергії, а всі союзники — HP у розмірі 10-20% від захисту власника.",
+    "ru": "Повышает защиту владельца на 48-96%. Когда владелец применяет навык Радости на всех союзников, получаемый всеми противниками урон повышается на 22-44% на 3 хода, владелец восстанавливает фиксированные 10 ед. энергии, а все союзники — HP в размере 10-20% от защиты владельца.",
+    "pt": "Aumenta a DEF do usuário em 48-96%. Quando o usuário usa uma Perícia de Euforia em todos os aliados, aumenta o Dano recebido por todos os inimigos em 22-44% por 3 turnos, regenera 10 de Energia fixa para o usuário e restaura os PV de todos os aliados em 10-20% da DEF do usuário."
+  },
+  "sources": [
+    {
+      "en": "Event Warp (Limited)",
+      "uk": "Стрибок події (Тимчасовий)",
+      "ru": "Прыжок события (Временный)",
+      "pt": "Salto de Evento (Limitado)"
+    }
+  ],
+  "assets": {
+    "art": "light_cones/colors_for_tomorrow/art.png"
+  }
+}

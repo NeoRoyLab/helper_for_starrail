@@ -121,6 +121,36 @@
       "action_url": ""
     },
     {
+      "id": "new_guide_pearl_2026_09_28",
+      "enabled": true,
+      "priority": 500,
+      "show_on_startup": true,
+      "published_at": "2026-09-28T00:00:00Z",
+      "starts_at": "",
+      "ends_at": "",
+      "min_app_version": "5.0.11",
+      "max_app_version": "",
+      "title": {
+        "en": "New guide available",
+        "ru": "Добавлен новый гайд",
+        "uk": "Додано новий гайд",
+        "pt": "Novo guia disponível"
+      },
+      "body": {
+        "en": "The Pearl guide is now available. Check her best Light Cones, Relics, stats, and team synergies.",
+        "ru": "В приложение добавлен гайд «Жемчуг». Посмотрите лучшие световые конусы, реликвии, характеристики и синергии.",
+        "uk": "У застосунок додано гайд «Перлина». Перегляньте найкращі світлові конуси, реліквії, характеристики та синергії.",
+        "pt": "O guia de Pearl já está disponível. Confira os melhores Cones de Luz, Relíquias, atributos e sinergias."
+      },
+      "action_label": {
+        "en": "",
+        "ru": "",
+        "uk": "",
+        "pt": ""
+      },
+      "action_url": ""
+    },
+    {
       "id": "google_play_update_5_0_20_2026_09_01",
       "enabled": true,
       "priority": 1000,

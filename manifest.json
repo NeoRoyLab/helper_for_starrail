@@ -2,15 +2,15 @@
   "manifests": [
     {
       "key": "characters",
-      "version": 121
+      "version": 122
     },
     {
       "key": "light_cones",
-      "version": 83
+      "version": 84
     },
     {
       "key": "relics",
-      "version": 31
+      "version": 32
     },
     {
       "key": "ornaments",
