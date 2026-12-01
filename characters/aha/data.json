@@ -1,0 +1,53 @@
+{
+  "id": "aha",
+  "name": {
+    "en": "Aeon ★ Aha",
+    "uk": "Еон ★ Аха",
+    "ru": "Эон ★ Аха",
+    "pt": "Aeon ★ Aha"
+  },
+  "rarity": 5,
+  "element": "quantum",
+  "path": "the_elation",
+  "description": {
+    "en": "The Aeon of Elation empowers Elation allies and deals Quantum damage. Build Speed to unlock stronger Elation bonuses, then use the Skill on your main damage dealer.",
+    "uk": "Еон Радості підсилює союзників цього Шляху й завдає квантової шкоди. Набирайте швидкість для сильніших бонусів Радості та застосовуйте навичку до головного героя, що завдає шкоди.",
+    "ru": "Эон Радости усиливает союзников этого Пути и наносит квантовый урон. Набирайте скорость, чтобы получить более сильные бонусы Радости, и применяйте навык к основному бойцу отряда.",
+    "pt": "O Aeon da Euforia fortalece aliados desse Caminho e causa Dano Quântico. Priorize VEL para obter bônus maiores de Euforia e use a Perícia no principal causador de dano da equipe."
+  },
+  "assets": {
+    "portrait": "characters/aha/portrait.png",
+    "thumbnail": "characters/aha/thumb.png"
+  },
+  "stats": { "hp": 1048, "atk": 679, "def": 509, "spd": 94, "taunt": 100 },
+  "materials": {
+    "ascension_group": "whimsy_wax",
+    "ascension_unique": "sneering_harlequin",
+    "trace_group": "the_fluffy_hand-drawn_storyboards",
+    "trace_unique": "high_hopes_of_the_falsely_enlightened"
+  },
+  "best_light_cones": [
+    { "item_id": "upon_the_first_echo_of_aha", "rarity": 5, "is_best": true },
+    { "item_id": "mushy_shroomys_adventures", "rarity": 4, "is_best": true }
+  ],
+  "best_relics": ["dreamlit_actor", "diviner_of_distant_reach"],
+  "best_ornaments": ["gods_moment_of_joy", "broken_keel"],
+  "relic_stats": {
+    "body": [{ "id": "crit_rate" }],
+    "feet": [{ "id": "speed" }],
+    "sphere": [{ "id": "hp_percent", "sep": "/" }, { "id": "def_percent" }],
+    "rope": [{ "id": "hp_percent", "sep": "/" }, { "id": "def_percent" }]
+  },
+  "best_substats": [
+    { "id": "speed", "sep": ">" },
+    { "id": "crit_rate", "sep": "/" },
+    { "id": "crit_dmg" }
+  ],
+  "synergy": [
+    "silver_wolf_lv_999",
+    "evanescia",
+    "sparxie",
+    "aventurine_waveflair",
+    "trailblazer_elation"
+  ]
+}

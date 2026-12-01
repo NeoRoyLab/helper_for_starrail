@@ -1,0 +1,27 @@
+{
+  "id": "upon_the_first_echo_of_aha",
+  "name": {
+    "en": "Upon the First Echo of \"Aha\"",
+    "uk": "Коли лунає перше «аха»",
+    "ru": "Когда раздаётся первое «аха»",
+    "pt": "Ao Primeiro Eco de “Aha”"
+  },
+  "rarity": 5,
+  "path": "elation",
+  "stats": { "hp_min": 43, "hp_max": 953, "atk_min": 26, "atk_max": 582, "def_min": 24, "def_max": 529 },
+  "description": {
+    "en": "Grants 12–20 base SPD. Using a Skill on another ally grants 10–18 Punchline, with a one-turn gap between triggers. It also lets all allies ignore 16–24% of enemy DEF for the rest of the battle. The DEF ignore does not stack.",
+    "uk": "Дає 12–20 од. базової швидкості. Застосування навички до іншого союзника дає 10–18 очок жарту з інтервалом в один хід. До кінця бою всі союзники ігнорують 16–24% захисту ворогів. Ігнорування захисту не підсумовується.",
+    "ru": "Даёт 12–20 ед. базовой скорости. Применение навыка к другому союзнику даёт 10–18 ед. Панчлайна с интервалом в один ход. До конца боя все союзники игнорируют 16–24% защиты противников. Игнорирование защиты не суммируется.",
+    "pt": "Concede 12–20 de VEL base. Usar a Perícia em outro aliado concede 10–18 pontos de Punchline, com um intervalo de um turno entre ativações. Todos os aliados também ignoram 16–24% da DEF inimiga pelo restante da batalha. O efeito de ignorar DEF não acumula."
+  },
+  "sources": [
+    {
+      "en": "Event Warp (Limited)",
+      "uk": "Стрибок події (Тимчасовий)",
+      "ru": "Прыжок события (Временный)",
+      "pt": "Salto de Evento (Limitado)"
+    }
+  ],
+  "assets": { "art": "light_cones/upon_the_first_echo_of_aha/art.png" }
+}
